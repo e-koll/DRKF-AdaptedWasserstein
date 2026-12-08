@@ -28,7 +28,7 @@ For the classical $W_2$ case, candidate laws also keep the nominal mean and cond
 Example 2 displays:
 
 - $\log(\mathrm{runtime})$ against $\log(\tau)$, where $\tau=T+1$, with a reference line of slope $3.5$.
-- Average MSE per time point, $\frac{1}{\tau}\sum_{t=0}^{T}\operatorname{Tr}(S_t)$, against $\tau$.
+- Average MSE per time point, $\frac{1}{\tau}\sum_{t=0}^{T}\mathrm{Tr}(S_t)$, against $\tau$.
 
 ## Solver output
 
@@ -36,7 +36,7 @@ Example 2 displays:
 B, S, Z, objective = solver.solve(eps=0.2)
 ```
 
-Returns conditional covariance blocks `B`, error matrices `S`, auxiliary matrices `Z`, and the objective $\sum_t\operatorname{Tr}(S_t)$.
+Returns conditional covariance blocks `B`, error matrices `S`, auxiliary matrices `Z`, and the objective $\sum_t\mathrm{Tr}(S_t)$.
 
 ## References
 
